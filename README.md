@@ -4,7 +4,7 @@
 >
 > **Eksamensform:** Individuell hjemmeeksamen
 >
-> **Karakter:** [fyll inn]
+> **Karakter:** C
 
 ## Teknologi & Rammeverk
 
@@ -34,12 +34,6 @@ Dette er min individuelle besvarelse i faget Cyberforsvar ved Høyskolen Kristia
 Oppgaven var bred og krevde at jeg satte meg inn i flere fagområder på kort tid. Søkene i Splunk var utfordrende: jeg fant ikke tegn til base64-kodet PowerShell, lateral bevegelse eller C2-trafikk, og jeg dokumenterte hva jeg hadde forsøkt.
 
 ---
-
-## Sensors begrunnelse (forkortet)
-
-> [fyll inn sitat fra sensor]
->
-> *Forbedringspunkt:* [fyll inn]
 
 Akademisk kontakt i faget var Henrik Ramberg.
 
